@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="247" viewBox="0 0 440 247" role="img" aria-labelledby="title"><title id="title">机器人和站位之间的指派距离与各自最近邻间距</title><style>text{font-family:system-ui,"Noto Sans CJK SC",sans-serif;font-size:18px;fill:#264457}.label{font-size:17px}.muted{fill:#496577}.blue{fill:#235a82}.green{fill:#08746e}.orange{fill:#a14c2a}.line{stroke:#9aafb9;stroke-width:1.5;fill:none}.link{stroke:#235a82;stroke-width:2.5;fill:none}.dash{stroke-dasharray:5 5}</style><defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#235a82"/></marker></defs><rect width="440" height="247" fill="#fff"/>
+ <text x="57" y="35">机器人起点</text><text x="294" y="35">参考站位</text>
+ <path d="M83 74L330 86M100 131L347 167M70 200L319 211" class="line dash"/>
+ <path d="M83 74L330 86" class="link" marker-end="url(#arr)"/>
+ <path d="M83 74L100 131M330 86L347 167" stroke="#08746e" stroke-width="2.7" fill="none"/>
+ <circle cx="83" cy="74" r="6" fill="#235a82"/><circle cx="100" cy="131" r="6" fill="#235a82"/><circle cx="70" cy="200" r="6" fill="#235a82"/>
+ <g fill="#08746e"><circle cx="330" cy="86" r="6"/><circle cx="347" cy="167" r="6"/><circle cx="319" cy="211" r="6"/></g>
+ <text x="179" y="67" class="label blue">移动距离</text>
+ <text x="34" y="110" class="label green">δᵢˢ</text><text x="355" y="126" class="label green">δⱼᵀ</text>
+ <text x="155" y="235" class="label muted">绿线：点集内最近邻距离</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="247" viewBox="0 0 440 247" role="img" aria-labelledby="title"><title id="title">有界 Voronoi 分区与 Lloyd 质心更新</title><style>text{font-family:system-ui,"Noto Sans CJK SC",sans-serif;font-size:18px;fill:#264457}.label{font-size:17px}.muted{fill:#496577}.blue{fill:#235a82}.green{fill:#08746e}.orange{fill:#a14c2a}.line{stroke:#9aafb9;stroke-width:1.5;fill:none}.link{stroke:#235a82;stroke-width:2.5;fill:none}.dash{stroke-dasharray:5 5}</style><defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#235a82"/></marker></defs><rect width="440" height="247" fill="#fff"/>
+ <path d="M35 49H185V186H35Z" fill="#eef5fa"/><path d="M185 49H405V186H185Z" fill="#eaf5f1"/>
+ <path d="M35 49H405V186H35Z" class="line" style="stroke:#527183;stroke-width:2"/>
+ <path d="M185 49V186" class="line dash" style="stroke:#08746e"/>
+ <text x="35" y="33">货物轮廓 Ω</text><text x="79" y="163" class="label muted">单元 V₁</text><text x="274" y="163" class="label muted">单元 V₂</text>
+ <path d="M96 83L108 114M274 83L292 114" class="link" marker-end="url(#arr)"/>
+ <circle cx="96" cy="83" r="5" fill="#235a82"/><circle cx="274" cy="83" r="5" fill="#235a82"/>
+ <circle cx="110" cy="117.5" r="6" fill="#fff" stroke="#08746e" stroke-width="2.4"/><circle cx="295" cy="117.5" r="6" fill="#fff" stroke="#08746e" stroke-width="2.4"/>
+ <circle cx="40" cy="220" r="4.5" fill="#235a82"/><text x="54" y="225" class="label">生成点</text>
+ <circle cx="159" cy="220" r="5" fill="white" stroke="#08746e" stroke-width="2"/><text x="173" y="225" class="label">单元质心</text>
+ <path d="M285 220H310" class="line dash" style="stroke:#08746e"/><text x="318" y="225" class="label">分区界</text>
+</svg>

@@ -1,0 +1,64 @@
+.robotics-collection {
+  --collection-width:1010px;
+}
+.robotics-collection .collection-intro {
+  width:min(100%,var(--collection-width));
+  margin:clamp(28px,5vw,62px) auto 28px;
+}
+.robotics-collection .collection-intro h1 {
+  font-size:clamp(2rem,5vw,4.5rem);
+  color:#20354a;
+  line-height:1.15;
+}
+.robotics-collection .collection-intro p {max-width:47em}
+.robotics-collection .collection-intro .chapter {margin:16px 0 0}
+.robotics-collection .robotics-work {padding-bottom:28px}
+.robotics-collection .robotics-work-title,.robotics-collection .robotics-work > .chapter {
+  width:min(100%,var(--collection-width));
+  margin-inline:auto;
+}
+.robotics-collection .robotics-work-title .work-title {
+  margin:5px 0 9px;
+  font-size:clamp(1.7rem,3.7vw,3.35rem);
+  letter-spacing:-.036em;
+  line-height:1.2;
+}
+.robotics-collection .project-chapter {margin-top:clamp(42px,6vw,72px)}
+.robotics-collection .project-chapter > header h3 {
+  font-size:clamp(1.4rem,3vw,2.3rem);
+  letter-spacing:-.028em;
+  line-height:1.23;
+}
+.robotics-collection #mpc .mpc-control-model h5,.robotics-collection #mpc .mpc-control-plates h5 {
+  margin:0 0 7px;
+  font-size:1rem;
+}
+.robotics-collection #mpc .mpc-method-module > header h4 {font-size:clamp(1.05rem,2vw,1.35rem)}
+.robotics-collection #lex .lex-chapter-first {margin-top:20px}
+.robotics-collection #lex .project-chapter {width:min(100%,var(--collection-width));margin-inline:auto}
+.lex-replay-grid,.lex-method-grid,.lex-results-group {
+  display:grid;
+  gap:16px clamp(16px,3vw,34px);
+  align-items:start;
+}
+.lex-replay-grid {grid-template-columns:minmax(0,1fr) minmax(0,.9fr);align-items:center}
+.lex-replay {width:min(100%,445px)}
+.lex-replay video {width:100%;height:auto;aspect-ratio:742/762;background:var(--project-field)}
+.lex-case-intro div+div {margin-top:16px;padding-top:13px;border-top:1px solid var(--project-line)}
+.lex-case-intro h4,.lex-case h4,.lex-math-note h4 {margin:0 0 7px;color:var(--project-ink);font-size:1.05rem}
+.lex-case-intro p,.lex-math-note p {font-size:.93rem;line-height:1.7;margin:0 0 6px}
+.lex-case-intro a {font-size:.9rem}
+.lex-case {margin-top:26px}
+.lex-case .sequence-note {margin:0}
+.lex-case .stage-sequence figure img {padding:0}
+.lex-method-grid {grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:center}
+.lex-math-note {min-width:0}
+.lex-equation {padding:7px 0;margin:10px 0;max-width:100%;overflow:auto;border-block:1px solid var(--project-line)}
+.lex-equation .katex-display {margin:0;text-align:left}
+.lex-equation .katex-display > .katex {text-align:left;font-size:1.1em}
+.lex-results-group {grid-template-columns:repeat(3,minmax(0,1fr))}
+.lex-results-group figure {min-width:0}
+.robotics-collection #repositories {width:min(100%,var(--collection-width));margin-inline:auto}
+@media(max-width:720px) {
+ .lex-replay-grid,.lex-method-grid,.lex-results-group {grid-template-columns:minmax(0,1fr)}
+}

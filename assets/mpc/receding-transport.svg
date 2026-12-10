@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="235" viewBox="0 0 700 235" role="img" aria-labelledby="title"><title id="title">接近目标站位、维持目标间距、执行首步并滚动重算</title><style>text{font-family:system-ui,"Noto Sans CJK SC",sans-serif;font-size:18px;fill:#264457}.label{font-size:17px}.muted{fill:#496577}.blue{fill:#235a82}.green{fill:#08746e}.orange{fill:#a14c2a}.line{stroke:#9aafb9;stroke-width:1.5;fill:none}.link{stroke:#235a82;stroke-width:2.5;fill:none}.dash{stroke-dasharray:5 5}</style><defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#235a82"/></marker></defs><rect width="700" height="235" fill="#fff"/>
+ <path d="M232 18V211M471 18V211" class="line" opacity=".55"/>
+ <text x="23" y="31">接近站位</text><text x="252" y="31">保持站位间距</text><text x="493" y="31">执行首步</text>
+ <g class="link" marker-end="url(#arr)"><path d="M35 96Q99 55 148 88"/><path d="M57 177Q105 187 146 162"/></g>
+ <rect x="126" y="64" width="76" height="117" fill="#eaf5f1" stroke="#92b7b0"/>
+ <g fill="#235a82"><circle cx="33" cy="97" r="5"/><circle cx="56" cy="177" r="5"/></g>
+ <g fill="#08746e"><circle cx="156" cy="92" r="5"/><circle cx="156" cy="158" r="5"/></g>
+ <text x="20" y="219" class="label muted">匹配位置作为参考</text>
+ <path d="M291 95L345 82L331 143Z" stroke="#08746e" stroke-width="2" fill="none"/>
+ <path d="M354 135L408 122L394 183Z" stroke="#08746e" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+ <path d="M322 106Q336 119 389 153" class="link" marker-end="url(#arr)"/>
+ <text x="253" y="219" class="label muted">编队中心趋近目标</text>
+ <path d="M505 97H554" class="link"/><path d="M554 97H672" class="line dash"/><path d="M554 97V146" class="line dash"/><path d="M554 146H603" class="link"/><path d="M603 146H680" class="line dash"/>
+ <circle cx="505" cy="97" r="5" fill="#235a82"/><circle cx="554" cy="146" r="5" fill="#235a82"/>
+ <text x="497" y="80" class="label blue">k</text><text x="545" y="171" class="label blue">k+1</text>
+ <text x="493" y="219" class="label muted">状态更新后重新求解</text>
+</svg>

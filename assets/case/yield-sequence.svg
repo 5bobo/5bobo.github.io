@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="180" viewBox="0 0 440 180" role="img" aria-labelledby="title">
+<title id="title">接近、低速等待、通过的闭环时序示意</title>
+<rect width="440" height="180" fill="#f3f7f8"/>
+<g fill="#35566b" font-family="Noto Sans CJK SC, Noto Sans CJK, sans-serif" font-size="19">
+<text x="29" y="37">减速接近</text><text x="177" y="37">低速等待</text><text x="331" y="37">通过</text>
+<text x="25" y="155" font-size="15">场景推进</text>
+</g>
+<g fill="none" stroke-width="1.5">
+<path d="M29 125H411L404 121M411 125L404 129" stroke="#93a9b5"/>
+<path d="M147 53V107M293 53V107" stroke="#b8cbd1" stroke-dasharray="3 4"/>
+<path d="M31 57Q87 61 146 92C202 95 245 94 291 92Q355 75 412 52" stroke="#246081" stroke-width="4"/>
+</g>
+<g fill="#246081"><circle cx="146" cy="92" r="4"/><circle cx="291" cy="92" r="4"/></g>
+</svg>

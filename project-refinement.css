@@ -1,0 +1,128 @@
+/* PPO evidence layouts */
+#ppo .ppo-results-block > header,
+#ppo .ppo-outcome-atlas,
+#ppo .ppo-diagnostics-atlas {
+  width:min(100%,1080px);
+  margin-inline:auto;
+}
+#ppo .ppo-results-block + .ppo-results-block {margin-top:clamp(42px,6.5vw,87px)}
+#ppo .ppo-results-block > header p {max-width:57em}
+#ppo .ppo-outcome-atlas {
+  display:grid;
+  grid-template-columns:minmax(0,1.63fr) minmax(0,1fr);
+  gap:20px clamp(20px,3vw,36px);
+  align-items:start;
+}
+.ppo-cohort,.ppo-case-study {min-width:0}
+.ppo-case-study p {font-size:.89rem;line-height:1.58;margin:0 0 10px}
+.ppo-case-media video {aspect-ratio:auto;width:100%;height:auto;display:block;background:var(--project-field)}
+.ppo-case-media .yield-schematic {width:min(100%,265px);margin:9px auto 0}
+.ppo-case-media .yield-schematic figcaption {margin-top:4px}
+.ppo-ablation-plate {width:min(100%,960px);margin-inline:auto}
+.ppo-study-scopes {
+  margin:0 0 13px;
+  padding:10px 0;
+  border-block:1px solid var(--project-line);
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1.22fr);
+  gap:9px 22px;
+}
+.ppo-study-scopes dt {color:var(--project-ink);font-weight:700;font-size:.92rem}
+.ppo-study-scopes dd {margin:3px 0 0;font-size:.87rem;line-height:1.5}
+.ppo-diagnostics-atlas {
+  display:grid;
+  grid-template-columns:minmax(0,1.16fr) minmax(0,1fr);
+  gap:18px 26px;
+  align-items:start;
+}
+.ppo-diagnostics-atlas > section {min-width:0}
+.ppo-diagnostics-atlas h3 {font-size:1.04rem}
+@media(max-width:785px) {
+  #ppo .ppo-outcome-atlas,.ppo-diagnostics-atlas {grid-template-columns:minmax(0,1fr)}
+  .ppo-cohort + .ppo-case-study {border-top:1px solid var(--project-line);padding-top:13px}
+  .ppo-case-media .yield-schematic {width:min(100%,290px)}
+}
+@media(max-width:540px) {
+  .ppo-study-scopes {grid-template-columns:minmax(0,1fr)}
+}
+
+/* MPC geometry, mathematics, and experiments */
+#mpc .project-chapter > header,
+#mpc .mpc-method-module {
+  width:min(100%,1010px);
+  margin-inline:auto;
+}
+#mpc .mpc-method-module + .mpc-method-module {
+  margin-top:clamp(26px,4vw,44px);
+  padding-top:17px;
+  border-top:1px solid var(--project-line);
+}
+#mpc .mpc-method-module > header {margin:0 0 11px}
+#mpc .mpc-method-module h3,#mpc .mpc-method-module h4 {margin:0 0 7px;color:var(--project-ink)}
+#mpc .mpc-method-module h4 {font-size:1rem}
+#mpc .mpc-method-module p {font-size:.93rem;line-height:1.67;margin:0}
+#mpc .mpc-cvt-grid,#mpc .mpc-emd-grid,#mpc .mpc-control-plates,#mpc .mpc-control-model {
+  display:grid;
+  gap:15px clamp(18px,3.2vw,38px);
+  align-items:start;
+}
+#mpc .mpc-cvt-grid {grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+#mpc .mpc-cvt-model {min-width:0}
+#mpc .mpc-cvt-model .mpc-method-plate {max-width:460px}
+#mpc .mpc-cvt-evidence {max-width:363px;justify-self:end;width:100%}
+#mpc .mpc-emd-grid {grid-template-columns:minmax(0,.72fr) minmax(0,1.28fr);align-items:end}
+#mpc .mpc-emd-grid figure {min-width:0}
+#mpc .mpc-method-plate picture {display:block}
+#mpc .mpc-method-plate figcaption {margin:7px 0 0}
+#mpc .mpc-control-plates {grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr)}
+#mpc .mpc-control-plates section {min-width:0}
+#mpc .mpc-control-plates figure > a {height:clamp(170px,20vw,245px);padding:8px;display:grid;place-items:center;min-width:0}
+#mpc .mpc-control-plates picture {width:100%;height:100%;min-height:0}
+#mpc .mpc-control-plates img {height:100%;object-fit:contain}
+#mpc .mpc-control-model {
+  grid-template-columns:minmax(0,.83fr) minmax(0,1.17fr);
+  border-block:1px solid var(--project-line);
+  background:var(--project-field);
+  padding:13px 16px 15px;
+  margin-top:17px;
+}
+#mpc .mpc-control-model section {container-type:inline-size;min-width:0}
+#mpc .mpc-emd-model {
+  display:grid;
+  grid-template-columns:minmax(0,.7fr) minmax(0,1.2fr) minmax(0,1.1fr);
+  border-block:1px solid var(--project-line);
+  padding:10px 0;
+  margin:15px 0 8px;
+  column-gap:20px;
+}
+#mpc .mpc-emd-model dt {font-size:.87rem;color:var(--project-muted);font-weight:650}
+#mpc .mpc-emd-model dd {margin:0}
+#mpc .mpc-display {max-width:100%;min-width:0;overflow:auto;padding:7px 0}
+#mpc .mpc-display .katex-display {text-align:left;margin:0}
+#mpc .mpc-display .katex-display > .katex {text-align:left;font-size:1.1em}
+#mpc .mpc-eq-compact {display:none}
+@container (max-width:465px) {
+  #mpc .mpc-eq-roomy {display:none}
+  #mpc .mpc-eq-compact {display:block}
+}
+#mpc .mpc-evidence-frame {width:min(100%,900px);margin-inline:auto}
+#mpc .mpc-result-pair {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.11fr);gap:16px 24px;align-items:end}
+#mpc .mpc-controls-evidence {margin-top:22px;padding-top:14px;border-top:1px solid var(--project-line)}
+#mpc .mpc-traces {width:100%;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:16px}
+@media(max-width:960px) {
+  #mpc .mpc-emd-model {grid-template-columns:minmax(0,1fr);row-gap:4px}
+  #mpc .mpc-emd-model > div {display:grid;grid-template-columns:minmax(8em,.6fr) minmax(0,1.4fr);align-items:center}
+}
+@media(max-width:760px) {
+  #mpc :is(.mpc-cvt-grid,.mpc-emd-grid,.mpc-control-plates,.mpc-control-model,.mpc-result-pair,.mpc-traces) {grid-template-columns:minmax(0,1fr)}
+  #mpc .mpc-cvt-evidence {justify-self:start}
+  #mpc .mpc-control-plates figure > a {height:auto;padding:5px}
+  #mpc .mpc-control-plates picture,#mpc .mpc-control-plates img {height:auto}
+  #mpc .mpc-control-model {padding-inline:11px}
+  #mpc .mpc-emd-model > div {display:block}
+}
+#mpc .mpc-cvt-grid {width:min(100%,900px);margin-inline:auto}
+.mobile-plot-reflow {display:block}
+@media(max-width:540px) {
+ .mobile-plot-reflow img {aspect-ratio:auto}
+}

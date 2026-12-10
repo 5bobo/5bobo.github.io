@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="244" viewBox="0 0 510 244" role="img" aria-labelledby="title"><title id="title">机器人膨胀外接圆与障碍圆之间的间距</title><style>text{font-family:system-ui,"Noto Sans CJK SC",sans-serif;font-size:18px;fill:#264457}.label{font-size:17px}.muted{fill:#496577}.blue{fill:#235a82}.green{fill:#08746e}.orange{fill:#a14c2a}.line{stroke:#9aafb9;stroke-width:1.5;fill:none}.link{stroke:#235a82;stroke-width:2.5;fill:none}.dash{stroke-dasharray:5 5}</style><defs><marker id="arr" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#235a82"/></marker></defs><rect width="640" height="244" fill="#fff"/>
+ <circle cx="137" cy="112" r="72" fill="#edf5fa" stroke="#235a82" stroke-width="2" stroke-dasharray="5 5"/>
+ <rect x="91" y="78" width="92" height="68" rx="2" fill="#dce9f2" stroke="#235a82" stroke-width="1.6" transform="rotate(-12 137 112)"/>
+ <circle cx="415" cy="112" r="78" fill="#f9efe8" stroke="#a14c2a" stroke-width="2" stroke-dasharray="5 5"/>
+ <path d="M371 111L383 66L430 60L466 100L458 145L425 162L382 150Z" fill="#f1dfd2" stroke="#a14c2a" stroke-width="1.5"/>
+ <path d="M137 112H415" class="line"/><path d="M137 112H209" stroke="#235a82" stroke-width="3"/><path d="M337 112H415" stroke="#a14c2a" stroke-width="3"/>
+ <path d="M209 104V120M337 104V120" stroke="#526e7e" stroke-width="1.6"/>
+ <text x="169" y="101" class="blue">rᵣ</text><text x="368" y="101" class="orange">rⱼ</text>
+ <text x="232" y="100" class="green">圆间间隙</text>
+ <circle cx="137" cy="112" r="4.5" fill="#235a82"/><circle cx="415" cy="112" r="4.5" fill="#a14c2a"/>
+ <path d="M137 191V210H415V196" class="line"/>
+ <text x="243" y="233" class="label muted">中心距离</text>
+ <text x="68" y="29" class="label blue">机器人外接圆</text><text x="372" y="29" class="label orange">障碍物圆</text>
+
+</svg>

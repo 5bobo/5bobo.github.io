@@ -1,0 +1,101 @@
+.tm-paper {
+  --tm-ink: #20354a;
+  --tm-muted: #465c6c;
+  --tm-teal: #08746e;
+  --tm-line: #d6e1e7;
+  color: var(--tm-ink);
+  max-width: 1180px;
+  font-family: "Inter", "Noto Sans CJK SC", system-ui, sans-serif;
+}
+.tm-paper :is(section, h2, h3) { scroll-margin-top: 24px; }
+.tm-paper p {color:var(--tm-muted); line-height:1.76}
+.tm-hero {max-width:790px; margin:clamp(22px,4vw,62px) auto 0; text-align:center}
+.tm-paper .tm-hero .method {color:var(--tm-teal); font-size:1.07rem; letter-spacing:.06em; margin-bottom:8px}
+.tm-paper .tm-hero h1 {font-size:clamp(2.45rem,6.5vw,5.25rem); letter-spacing:-.04em; line-height:1.13; margin:0; max-width:none}
+.tm-paper .tm-hero > p:last-child {max-width:38em; margin:20px auto 0; font-size:clamp(.96rem,1.5vw,1.16rem)}
+.tm-paper .tm-nav {justify-content:center; margin:24px auto 0; padding:12px 0; border-top:0; max-width:720px}
+.tm-paper .tm-replay {max-width:960px; margin:0 auto}
+.tm-paper .tm-replay .scene-gallery {width:100%; margin:0 auto}
+.tm-replay .scene-controls {margin:16px 0 12px; justify-content:center}
+.tm-replay .scene-controls button {border:0;border-bottom:2px solid transparent; padding:9px 10px; color:var(--tm-muted); background:none}
+.tm-replay .scene-controls button[aria-pressed="true"] {border-color:var(--tm-teal);color:var(--tm-teal); background:#eef7f6}
+.tm-replay video {aspect-ratio:16/9; background:#f5f8f9}
+.tm-replay figure {margin:0}
+.tm-replay figcaption,.tm-replay-note {font-size:.85rem; line-height:1.7; margin:8px 0 0}
+.tm-method,.tm-experiment,.tm-model {margin:clamp(62px,10vw,130px) 0 0}
+.tm-section-title {border-top:1px solid var(--tm-line); padding-top:22px; margin-bottom:24px}
+.tm-section-title h2 {font-size:clamp(1.75rem,4vw,3.12rem); line-height:1.2; margin:0; letter-spacing:-.04em}
+.tm-section-title p {max-width:46em; margin:11px 0 0}
+.tm-method-index {display:flex; flex-wrap:wrap; gap:8px 24px; margin:0 0 20px}
+.tm-method-index a {color:var(--tm-teal); text-underline-offset:4px; padding-block:6px}
+.tm-paper .mapf-equation {display:block; max-width:100%; min-width:0; background:none; border-block:1px solid var(--tm-line); padding:10px 0; margin:10px 0 13px; overflow:auto}
+.tm-paper .katex {font-size:1.04em}
+.tm-paper .mapf-equation .katex-display {margin:0; text-align:left}
+.tm-paper .mapf-equation .katex-display > .katex {text-align:left; width:max-content; min-width:100%; padding:4px 9px}
+.tm-experiment .mapf-figure {margin-inline:0}
+.tm-experiment .table-scroll {margin-top:26px}
+.tm-experiment .study-source {max-width:62em}
+.tm-paper :focus-visible {outline:2px solid var(--tm-teal); outline-offset:4px}
+.tm-stage {padding:clamp(26px,4.2vw,56px) 0;border-top:1px solid var(--tm-line)}
+.tm-stage h3 {display:flex;align-items:baseline;gap:.55em;margin:0 0 10px;font-size:clamp(1.48rem,2.85vw,2.38rem);line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
+.tm-step {flex:none;color:var(--tm-teal);font-size:.52em;font-weight:700;letter-spacing:0;font-variant-numeric:tabular-nums}
+.tm-stage-intro {max-width:44em;margin:0 0 23px;text-wrap:pretty}
+.tm-search-atlas,.tm-guide-sequence,.tm-mpc-geometry,.tm-select-comparison {display:grid;gap:18px 24px}
+.tm-search-atlas {grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px}
+.tm-guide-sequence,.tm-mpc-geometry {grid-template-columns:repeat(3,minmax(0,1fr))}
+.tm-select-comparison {grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px;margin-top:16px}
+.tm-panel {margin:0;min-width:0;display:grid;grid-template-rows:1fr auto;border-bottom:1px solid var(--tm-line)}
+.tm-panel > a {display:flex;align-items:center;justify-content:center;padding:9px 10px;min-width:0;background:#f5f8f9}
+.tm-panel img {display:block;width:min(100%,390px);height:auto;max-height:none}
+.tm-panel figcaption {padding:10px 0 12px;min-height:3.7em;margin:0;color:var(--tm-muted);font-size:.85rem;line-height:1.58}
+.tm-panel figcaption strong {display:block;margin-bottom:2px;color:var(--tm-teal)}
+.tm-stage h4 {font-size:1.12rem;line-height:1.4;margin:0}
+.tm-search-conditions {display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:18px;align-items:baseline;max-width:830px;margin-top:19px}
+.tm-search-conditions p {grid-column:2;margin:0;font-size:.88rem}
+.tm-guide-model {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px 30px;align-items:center;max-width:980px;margin:23px 0 0}
+.tm-guide-model p {font-size:.92rem;margin:0}
+.tm-paper .tm-stage-output {margin:18px 0 0;font-size:.89rem}
+.tm-stage-output strong {color:var(--tm-teal);margin-right:.45em}
+.tm-paper .tm-formula {border:0;padding:2px 0;margin:8px 0;scrollbar-color:#8196a1 transparent}
+.tm-paper .tm-formula .katex-display > .katex {padding:3px 4px}
+.tm-ocp {background:#f3f7f8;margin:24px 0 0;padding:clamp(16px,3vw,30px)}
+.tm-ocp-heading {display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;justify-content:space-between;padding-bottom:13px;border-bottom:1px solid var(--tm-line)}
+.tm-ocp-heading h4 {font-size:clamp(1.15rem,2vw,1.5rem)}
+.tm-ocp-heading p {font-size:.85rem;margin:0}
+.tm-ocp-body {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,56px)}
+.tm-ocp-part {min-width:0;padding:17px 0 12px}
+.tm-ocp-part:nth-child(2) {grid-column:2;grid-row:1 / span 2}
+.tm-ocp-obstacles {border-top:1px solid var(--tm-line)}
+.tm-ocp-part h5 {font-size:1rem;color:var(--tm-ink);margin:0}
+.tm-ocp-part h5 span {font-size:.85rem;font-weight:500;color:var(--tm-muted);margin-left:.45em}
+.tm-ocp-part p {font-size:.875rem;margin:0}
+.tm-ocp .katex {font-size:1em}
+.tm-symbols {border-top:1px solid var(--tm-line);margin:4px 0 0;padding:12px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px 18px}
+.tm-symbols dt,.tm-symbols dd {margin:0}
+.tm-symbols dt {font-size:.91rem;color:var(--tm-ink)}
+.tm-symbols dd {font-size:.83rem;color:var(--tm-muted);line-height:1.55}
+.tm-execution {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px;max-width:980px;margin:18px 0 0;padding-left:0!important;list-style:none}
+.tm-execution li {margin:0!important;min-width:0;font-size:.9rem}
+.tm-execution strong {display:block;color:var(--tm-ink);margin-bottom:2px}
+.tm-paper .mapf-equation:focus-visible {outline-offset:1px}
+@media(max-width:900px) {
+  .tm-ocp-body {display:block}
+  .tm-ocp-part + .tm-ocp-part {border-top:1px solid var(--tm-line)}
+}
+@media(max-width:730px) {
+  .tm-guide-sequence,.tm-mpc-geometry,.tm-select-comparison,.tm-search-atlas {grid-template-columns:minmax(0,1fr);gap:13px;max-width:560px}
+  .tm-guide-model,.tm-search-conditions {display:block}
+  .tm-execution {grid-template-columns:minmax(0,1fr)}
+  .tm-execution strong {display:inline;margin-right:.45em}
+  .tm-symbols {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tm-paper .tm-nav {gap:12px}
+  .tm-replay .scene-controls {justify-content:flex-start;gap:4px 8px}
+}
+
+/* Keep the axes on white, and use one rule for the whole trajectory sequence. */
+.tm-panel > a {background:var(--paper)}
+.tm-guide-sequence {border-block:1px solid var(--tm-line);padding-top:8px}
+.tm-guide-sequence .tm-panel {border-bottom:0}
+.tm-guide-sequence figcaption {padding-left:8px}
+.tm-ocp .katex {font-size:1.08em}
+.tm-symbols .katex {font-size:1em}
