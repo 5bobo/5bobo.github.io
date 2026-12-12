@@ -12,7 +12,7 @@
 .plan-step h3 span {color:var(--plan-teal);font-size:.57em;font-variant-numeric:tabular-nums;flex:none}
 .plan-step h4 {margin:0 0 4px;font-size:1.05rem;color:var(--plan-blue)}
 .plan-step p {margin:0;font-size:.94rem;line-height:1.7}
-.plan-step .plan-intro {font-size:1rem;margin:0 0 23px;max-width:45em;text-wrap:pretty}
+.plan-step .plan-intro {font-size:1rem;margin:0 0 23px;max-width:62rem}
 .plan-strip,.plan-pair,.plan-clauses,.plan-cl-clearance,.plan-cl-replan,.plan-window,.plan-ps-priority,.plan-ps-duration {display:grid;align-items:start;gap:16px clamp(18px,3vw,36px);min-width:0}
 .plan-strip {grid-template-columns:repeat(3,minmax(0,1fr))}
 .plan-pair,.plan-clauses,.plan-window {grid-template-columns:repeat(2,minmax(0,1fr))}

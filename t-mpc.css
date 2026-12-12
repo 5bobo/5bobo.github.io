@@ -12,7 +12,7 @@
 .tm-hero {max-width:790px; margin:clamp(22px,4vw,62px) auto 0; text-align:center}
 .tm-paper .tm-hero .method {color:var(--tm-teal); font-size:1.07rem; letter-spacing:.06em; margin-bottom:8px}
 .tm-paper .tm-hero h1 {font-size:clamp(2.45rem,6.5vw,5.25rem); letter-spacing:-.04em; line-height:1.13; margin:0; max-width:none}
-.tm-paper .tm-hero > p:last-child {max-width:38em; margin:20px auto 0; font-size:clamp(.96rem,1.5vw,1.16rem)}
+.tm-paper .tm-hero > p:last-child {max-width:100%; margin:20px auto 0; font-size:clamp(.96rem,1.5vw,1.16rem)}
 .tm-paper .tm-nav {justify-content:center; margin:24px auto 0; padding:12px 0; border-top:0; max-width:720px}
 .tm-paper .tm-replay {max-width:960px; margin:0 auto}
 .tm-paper .tm-replay .scene-gallery {width:100%; margin:0 auto}
@@ -25,7 +25,7 @@
 .tm-method,.tm-experiment,.tm-model {margin:clamp(62px,10vw,130px) 0 0}
 .tm-section-title {border-top:1px solid var(--tm-line); padding-top:22px; margin-bottom:24px}
 .tm-section-title h2 {font-size:clamp(1.75rem,4vw,3.12rem); line-height:1.2; margin:0; letter-spacing:-.04em}
-.tm-section-title p {max-width:46em; margin:11px 0 0}
+.tm-section-title p {max-width:64rem; margin:11px 0 0}
 .tm-method-index {display:flex; flex-wrap:wrap; gap:8px 24px; margin:0 0 20px}
 .tm-method-index a {color:var(--tm-teal); text-underline-offset:4px; padding-block:6px}
 .tm-paper .mapf-equation {display:block; max-width:100%; min-width:0; background:none; border-block:1px solid var(--tm-line); padding:10px 0; margin:10px 0 13px; overflow:auto}
@@ -39,7 +39,7 @@
 .tm-stage {padding:clamp(26px,4.2vw,56px) 0;border-top:1px solid var(--tm-line)}
 .tm-stage h3 {display:flex;align-items:baseline;gap:.55em;margin:0 0 10px;font-size:clamp(1.48rem,2.85vw,2.38rem);line-height:1.25;letter-spacing:-.035em;text-wrap:balance}
 .tm-step {flex:none;color:var(--tm-teal);font-size:.52em;font-weight:700;letter-spacing:0;font-variant-numeric:tabular-nums}
-.tm-stage-intro {max-width:44em;margin:0 0 23px;text-wrap:pretty}
+.tm-stage-intro {max-width:62rem;margin:0 0 23px}
 .tm-search-atlas,.tm-guide-sequence,.tm-mpc-geometry,.tm-select-comparison {display:grid;gap:18px 24px}
 .tm-search-atlas {grid-template-columns:repeat(2,minmax(0,1fr));max-width:980px}
 .tm-guide-sequence,.tm-mpc-geometry {grid-template-columns:repeat(3,minmax(0,1fr))}

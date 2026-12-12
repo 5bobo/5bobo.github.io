@@ -6,7 +6,7 @@
   margin-inline:auto;
 }
 #ppo .ppo-results-block + .ppo-results-block {margin-top:clamp(42px,6.5vw,87px)}
-#ppo .ppo-results-block > header p {max-width:57em}
+#ppo .ppo-results-block > header p {max-width:62rem}
 #ppo .ppo-outcome-atlas {
   display:grid;
   grid-template-columns:minmax(0,1.63fr) minmax(0,1fr);
