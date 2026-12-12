@@ -1,0 +1,57 @@
+.planning-study {
+  --plan-blue:#234759;
+  --plan-teal:#0b716a;
+  --plan-line:#d9e4e7;
+  --plan-field:#f3f7f8;
+}
+.plan-method {margin-top:clamp(55px,9vw,100px);border-top:1px solid var(--plan-line);padding-top:24px}
+.plan-method > h2 {font-size:clamp(1.85rem,4vw,3rem);line-height:1.18}
+.plan-kind {margin:10px 0 0;color:var(--secondary);font-size:.9rem}
+.plan-step {padding:clamp(25px,4.5vw,48px) 0;border-bottom:1px solid var(--plan-line)}
+.plan-step h3 {display:flex;align-items:baseline;gap:.6em;margin:0 0 9px;color:var(--plan-blue);font-size:clamp(1.42rem,2.85vw,2.05rem);line-height:1.26;text-wrap:balance}
+.plan-step h3 span {color:var(--plan-teal);font-size:.57em;font-variant-numeric:tabular-nums;flex:none}
+.plan-step h4 {margin:0 0 4px;font-size:1.05rem;color:var(--plan-blue)}
+.plan-step p {margin:0;font-size:.94rem;line-height:1.7}
+.plan-step .plan-intro {font-size:1rem;margin:0 0 23px;max-width:45em;text-wrap:pretty}
+.plan-strip,.plan-pair,.plan-clauses,.plan-cl-clearance,.plan-cl-replan,.plan-window,.plan-ps-priority,.plan-ps-duration {display:grid;align-items:start;gap:16px clamp(18px,3vw,36px);min-width:0}
+.plan-strip {grid-template-columns:repeat(3,minmax(0,1fr))}
+.plan-pair,.plan-clauses,.plan-window {grid-template-columns:repeat(2,minmax(0,1fr))}
+.plan-clauses {margin-top:17px;border-top:1px solid var(--plan-line);padding-top:16px}
+.plan-clauses > section,.plan-cl-clearance > div,.plan-window > section {min-width:0}
+.plan-cl-clearance {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
+.plan-cl-clearance h4:not(:first-child) {margin-top:13px}
+.plan-support {max-width:780px;margin-top:18px}
+.plan-cl-replan,.plan-ps-duration {grid-template-columns:minmax(0,.77fr) minmax(0,1.43fr);align-items:center}
+.plan-ps-priority {grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);align-items:center}
+.plan-ps-priority .plan-model-band {margin:0}
+.plan-ps-duration {grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center}
+.plan-bezier {max-width:920px}
+.plan-picture {min-width:0;margin:0;border-bottom:1px solid var(--plan-line)}
+.plan-picture a {display:flex;justify-content:center;color:var(--plan-teal)}
+.plan-picture img {display:block;width:min(100%,425px);height:auto;max-height:none}
+.plan-picture.plan-circle img,.plan-cl-replan .plan-picture:last-child img,.plan-ps-duration .plan-picture:first-child img {width:100%}
+.plan-picture figcaption {font-size:.84rem;line-height:1.55;margin:7px 0 10px;color:var(--secondary)}
+.plan-model-band {margin:18px 0 0;padding:clamp(13px,2.2vw,24px);background:var(--plan-field);min-width:0}
+.plan-model-band p+p,.plan-lp p+p {margin-top:8px}
+.plan-lp {background:var(--plan-field);padding:clamp(13px,2.2vw,24px);border:0}
+.plan-math,.planning-study .mapf-equation {min-width:0;max-width:100%;overflow:auto;scrollbar-color:#7d9099 transparent}
+.plan-math {padding:3px 0;margin:5px 0 8px}
+.plan-math .katex-display,.planning-study .mapf-equation .katex-display {margin:0;text-align:left}
+.plan-math .katex-display > .katex,.planning-study .mapf-equation .katex-display > .katex {width:max-content;text-align:left;padding:3px 4px}
+.plan-math .katex {font-size:1.08em}
+.planning-study .mapf-reference-model h3 {font-size:1.12rem;line-height:1.4;margin:21px 0 8px}
+.planning-study .mapf-reference-model table {min-width:480px}
+.plan-log .study-detail-content {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+@media(max-width:900px) {
+  .plan-ps-priority {grid-template-columns:minmax(0,1fr)}
+  .plan-cl-clearance {grid-template-columns:minmax(0,1fr)}
+  .plan-circle {width:min(100%,750px)}
+}
+@media(max-width:670px) {
+  .plan-strip,.plan-pair,.plan-clauses,.plan-cl-replan,.plan-window,.plan-ps-duration,.plan-log .study-detail-content {grid-template-columns:minmax(0,1fr)}
+  .plan-clauses > section+section {border-top:1px solid var(--plan-line);padding-top:12px}
+  .plan-step .plan-intro {margin-bottom:16px}
+  .plan-method {margin-top:45px}
+}
+.plan-circle picture {display:block;width:100%}
+.plan-picture img {background:var(--paper)}
