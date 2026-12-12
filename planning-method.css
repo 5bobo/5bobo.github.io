@@ -13,14 +13,21 @@
 .plan-step h4 {margin:0 0 4px;font-size:1.05rem;color:var(--plan-blue)}
 .plan-step p {margin:0;font-size:.94rem;line-height:1.7}
 .plan-step .plan-intro {font-size:1rem;margin:0 0 23px;max-width:62rem}
-.plan-strip,.plan-pair,.plan-clauses,.plan-cl-clearance,.plan-cl-replan,.plan-window,.plan-ps-priority,.plan-ps-duration {display:grid;align-items:start;gap:16px clamp(18px,3vw,36px);min-width:0}
+.plan-strip,.plan-pair,.plan-clauses,.plan-cl-replan,.plan-window,.plan-ps-priority,.plan-ps-duration {display:grid;align-items:start;gap:16px clamp(18px,3vw,36px);min-width:0}
 .plan-strip {grid-template-columns:repeat(3,minmax(0,1fr))}
 .plan-pair,.plan-clauses,.plan-window {grid-template-columns:repeat(2,minmax(0,1fr))}
 .plan-clauses {margin-top:17px;border-top:1px solid var(--plan-line);padding-top:16px}
-.plan-clauses > section,.plan-cl-clearance > div,.plan-window > section {min-width:0}
-.plan-cl-clearance {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);align-items:center}
-.plan-cl-clearance h4:not(:first-child) {margin-top:13px}
-.plan-support {max-width:780px;margin-top:18px}
+.plan-clauses > section,.plan-window > section {min-width:0}
+.plan-occupancy {display:grid;gap:26px}
+.plan-occupancy-topic {border-top:1px solid var(--plan-line);padding-top:14px}
+.plan-occupancy-topic > h4 {margin-bottom:12px}
+.plan-occupancy-pair {display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:12px clamp(18px,3vw,36px);align-items:center}
+.plan-occupancy-rule {min-width:0}
+.plan-occupancy-topic > .plan-circle {width:min(100%,780px);margin-top:16px}
+@media(max-width:670px) {
+  .plan-occupancy-pair {grid-template-columns:minmax(0,1fr)}
+  .plan-occupancy-pair > figure {width:min(100%,340px)}
+}
 .plan-cl-replan,.plan-ps-duration {grid-template-columns:minmax(0,.77fr) minmax(0,1.43fr);align-items:center}
 .plan-ps-priority {grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);align-items:center}
 .plan-ps-priority .plan-model-band {margin:0}
@@ -44,8 +51,6 @@
 .plan-log .study-detail-content {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 @media(max-width:900px) {
   .plan-ps-priority {grid-template-columns:minmax(0,1fr)}
-  .plan-cl-clearance {grid-template-columns:minmax(0,1fr)}
-  .plan-circle {width:min(100%,750px)}
 }
 @media(max-width:670px) {
   .plan-strip,.plan-pair,.plan-clauses,.plan-cl-replan,.plan-window,.plan-ps-duration,.plan-log .study-detail-content {grid-template-columns:minmax(0,1fr)}
