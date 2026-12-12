@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="210" viewBox="0 0 520 210">
+<title>高斯位置概率质量与几何膨胀</title>
+<rect width="520" height="210" fill="#f3f7f8"/>
+<ellipse cx="165" cy="102" rx="117" ry="66" transform="rotate(-19 165 102)" fill="#f5e8de" stroke="#a45c38" stroke-width="2"/>
+<ellipse cx="165" cy="102" rx="94" ry="43" transform="rotate(-19 165 102)" fill="#e2f1ee" stroke="#08746e" stroke-width="2"/>
+<ellipse cx="165" cy="102" rx="76" ry="35" transform="rotate(-19 165 102)" fill="none" stroke="#235a82" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M96 126L234 78M151 64L179 140" stroke="#879ead" stroke-width="1.5"/>
+<circle cx="165" cy="102" r="4" fill="#223d54"/>
+<g font-family="sans-serif" font-size="18" fill="#284354">
+<text x="153" y="95">μ</text><text x="300" y="58" fill="#235a82">较大 ε 的概率轮廓</text>
+<text x="300" y="101" fill="#08746e">较小 ε 的概率轮廓</text>
+<text x="300" y="143" fill="#a45c38">半轴加几何半径</text>
+<text x="45" y="195" font-size="16">不同方向的预测方差决定椭圆长短轴</text>
+</g>
+</svg>
