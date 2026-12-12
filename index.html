@@ -3,13 +3,17 @@
 <title>Research Portfolio | Robotics & Autonomous Systems</title><link rel="stylesheet" href="style.css?v=20261210"><script src="site.js?v=20261210" defer></script></head>
 <body><a class="skip" href="#main">跳到正文</a>
 <header class="shell mast"><a class="brand" href="index.html">Research Portfolio</a><nav class="project-nav" aria-label="研究项目">
+<a class="nav-project" href="cl-cbs.html">CL-CBS</a>
 <a class="nav-project" href="t-mpc.html">T-MPC++</a>
 <a class="nav-project" href="robotics.html">多机器人优化控制与协同搬运</a>
 <a class="nav-project" href="ppo.html">PPO 通行决策</a>
-<a class="nav-project" href="cl-cbs.html">CL-CBS</a>
 <a class="nav-project" href="vla.html">UniDriveVLA 复现</a>
 </nav></header><main class="shell" id="main"><section class="intro"><h1>机器人规划与控制</h1><p>动态避障、多机器人协同与自动驾驶闭环决策。</p></section>
 <section id="research" aria-label="研究项目">
+<article class="entry">
+<div class="entry-copy"><p class="method">CL-CBS / Hybrid A*</p><h2><a href="cl-cbs.html">CL-CBS 车式多车路径规划</a></h2><p>用 Hybrid A* 生成可执行的单车路径，再通过冲突分支协调多车通行。</p><a class="project-link" href="cl-cbs.html">查看项目 <span aria-hidden="true">↗</span></a></div>
+<figure class="scene-preview"><a href="cl-cbs.html" aria-label="查看 CL-CBS"><img src="assets/mapf/cl-cbs-10.webp" alt="十车障碍地图规划回放" loading="lazy"></a><figcaption>车式 AGV · 十车仿真</figcaption></figure>
+</article>
 <article class="entry">
 <div class="entry-copy"><p class="method">T-MPC++</p><h2><a href="t-mpc.html">动态避障与控制</a></h2><p>在移动行人环境中并行比较多种绕行轨迹，再滚动更新控制。</p><a class="project-link" href="t-mpc.html">查看项目 <span aria-hidden="true">↗</span></a></div>
 <figure class="scene-preview"><a href="t-mpc.html" aria-label="查看动态避障与控制"><img src="assets/mapf/t-mpc-headon.png" alt="迎面会车的候选轨迹与已执行路径" loading="lazy"></a><figcaption>ROS/Gazebo · 迎面会车</figcaption></figure>
@@ -21,10 +25,6 @@
 <article class="entry">
 <div class="entry-copy"><p class="method">PPO / CARLA</p><h2><a href="ppo.html">PPO 通行决策</a></h2><p>融合车辆历史与语义 BEV 学习通行时机，五个训练种子的平均成功率为 96.8%。</p><a class="project-link" href="ppo.html">查看项目 <span aria-hidden="true">↗</span></a></div>
 <figure class="scene-preview"><a href="ppo.html" aria-label="查看PPO 通行决策"><img src="assets/case/crossing.webp" alt="CARLA 路口自车与周围车辆" loading="lazy"></a><figcaption>Town03 · 闭环评估录像帧</figcaption></figure>
-</article>
-<article class="entry">
-<div class="entry-copy"><p class="method">CL-CBS / Hybrid A*</p><h2><a href="cl-cbs.html">CL-CBS 车式多车路径规划</a></h2><p>用 Hybrid A* 生成可执行的单车路径，再通过冲突分支协调多车通行。</p><a class="project-link" href="cl-cbs.html">查看项目 <span aria-hidden="true">↗</span></a></div>
-<figure class="scene-preview"><a href="cl-cbs.html" aria-label="查看 CL-CBS"><img src="assets/mapf/cl-cbs-10.webp" alt="十车障碍地图规划回放" loading="lazy"></a><figcaption>车式 AGV · 十车仿真</figcaption></figure>
 </article>
 <article class="entry">
 <div class="entry-copy"><p class="method">UniDriveVLA / Bench2Drive</p><h2><a href="vla.html">UniDriveVLA 复现</a></h2><p>复现视觉语言动作模型的 CARLA 闭环评测，展示施工占道、车辆切入和路口转弯。</p><a class="project-link" href="vla.html">查看项目 <span aria-hidden="true">↗</span></a></div>
